@@ -34,7 +34,14 @@ void setup(void) {
 
 void loop() {
 
-  tft.fillScreen(TFT_GREY);
+////testing one color at a time
+//  tft.fillScreen(TFT_GREY);
+//  tft.fillScreen(TFT_BLACK);
+//  tft.fillScreen(TFT_GREEN);
+//  tft.fillScreen(TFT_WHITE);
+//  tft.fillScreen(TFT_BLUE);
+  tft.fillScreen(TFT_RED);
+
   // Draw some random ellipses
   for (int i = 0; i < 4; i++)
   {
